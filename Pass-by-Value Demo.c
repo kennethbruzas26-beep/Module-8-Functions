@@ -1,19 +1,18 @@
-
 #include <stdio.h>
 
-Void tryToDouble(int num);
+void tryToDouble(int num);
 
-Int main(void) {
-    Int num = 7;
+int main(void) {
+    int num = 7;
 
-    Printf(“Before calling tryToDouble: num = %d\n”, num);
+    printf("Before calling tryToDouble: num = %d\n", num);
     tryToDouble(num);
-    printf(“After calling tryToDouble: num = %d\n”, num);
+    printf("After calling tryToDouble: num = %d\n", num);
 
     return 0;
 }
 
-Void tryToDouble(int num) {
-    Num = num * 2;
-    Printf(“Inside tryToDouble, doubled value = %d\n”, num);
+void tryToDouble(int num) {
+    num = num * 2;
+    printf("Inside tryToDouble, doubled value = %d\n", num);
 }
