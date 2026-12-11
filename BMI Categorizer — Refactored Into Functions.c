@@ -1,36 +1,35 @@
 #include <stdio.h>
 
-Float calculateBMI(float weightKg, float heightM);
-Void categorizeBMI(float bmi);
+float calculateBMI(float weightKg, float heightM);
+void categorizeBMI(float bmi);
 
-Int main(void) {
-    Float weightKg, heightM, bmi;
+int main(void) {
+    float weightKg, heightM, bmi;
 
-    Printf(“Enter weight (kg): “);
-    Scanf(“%f”, &weightKg);
-    Printf(“Enter height (m): “);
-    Scanf(“%f”, &heightM);
+    printf("Enter weight (kg): ");
+    scanf("%f", &weightKg);
+    printf("Enter height (m): ");
+    scanf("%f", &heightM);
 
-    Bmi = calculateBMI(weightKg, heightM);
-    Printf(“BMI: %.2f\n”, bmi);
+    bmi = calculateBMI(weightKg, heightM);
+    printf("BMI: %.2f\n", bmi);
     categorizeBMI(bmi);
-
+        
     return 0;
 }
 
-Float calculateBMI(float weightKg, float heightM) {
-    Return weightKg / (heightM * heightM);
+float calculateBMI(float weightKg, float heightM) {
+    return weightKg / (heightM * heightM);
 }
 
-Void categorizeBMI(float bmi) {
-    If (bmi < 18.5f) {
-        Printf(“Category: Underweight\n”);
+void categorizeBMI(float bmi) {
+    if (bmi < 18.5f) {
+        printf("Category: Underweight\n");
     } else if (bmi < 25.0f) {
-        Printf(“Category: Normal\n”);
+        printf("Category: Normal\n");
     } else if (bmi < 30.0f) {
-        Printf(“Category: Overweight\n”);
+        printf("Category: Overweight\n");
     } else {
-        Printf(“Category: Obese\n”);
+        printf("Category: Obese\n");
     }
 }
-
